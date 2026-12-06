@@ -1,0 +1,9 @@
+date_msk	task	status	platform_score	local_score	csv	source	sha256
+2026-11-29 13:44	2b	best_confirmed_by_filename	19.9011	27.0129 (100)	2b/submissions/2026-11-29-attempt-05-lb-19.9011.csv	2b/qwen-arithmetic.csv	9d825ca223a2c15588eedcff2e833f66187b010da83c21b73bc59ec6dc39d8b8
+2026-11-29 23:42	2a	accepted_finalist	94.4914	94.3004	2a/submissions/2026-11-29-attempt-09-lb-94.4914.csv	2a/strict-three/kaggle/paired-stack.csv	ef88441fbb488eab086cc3f89e988d0d5efdd7d23c00e2a4b693ed17cd7cf893
+2026-11-29 23:55	2a	best_confirmed	94.6300	94.4798	2a/submissions/2026-11-29-attempt-10-lb-94.6300.csv	2a/strict-three/kaggle/context-odds.csv	ef333ece2d3115fe2e9f0c6bd5525343c70a1959b05e47d5ad7da16f7de3f69f
+2026-12-01 22:23	2b	candidate_before_screenshot		52.9574	2b/submissions/2026-12-01-three-source-metric-oof-52.9574.csv	2b/overnight/three-source-metric.csv	461315ba9e0c27150a69d655400d775909f739d63f978f7d98418855dd20526c
+2026-12-01 ~22:47	2b	leaderboard_screenshot_file_unverified	51.3446			docs/SUBMISSIONS.md	
+2026-12-01 23:34	2b	local_milestone		57.4857	2b/submissions/2026-12-01-token-pair-reranked-oof-57.4857.csv	2b/overnight/token-pair-reranked.csv	f7cbce1011c563dc7348a5292afde310f2dc8b85d6908cae1054155f3d46b035
+2026-12-03	2b	best_local		59.0867	2b/submissions/2026-12-03-best-local-cv-59.0867.csv	2b/overnight/best-local.csv	13e19baef6f97c0ce6b44ca1a00cc6d699feb72f149c2504c4a55636d717dec7
+2026-12-03	2b	local_candidate		59.769 (OOF)	2b/submissions/2026-12-03-token-pair-final.csv	2b/overnight/token-pair-final.csv	7774fbc396b00003de5d28dc373ea9f0fea05c684fb2010357221ae233c190e7

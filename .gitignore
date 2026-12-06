@@ -1,0 +1,41 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.gpu-*/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets & local config
+.env
+.env.*
+
+# Model weights, caches, and large binary artifacts
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.onnx
+*.gguf
+*.joblib
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Runtime logs & temp outputs
+*.log
+*.pid
+*.lock
+tmp/
+runs/
+outbox/

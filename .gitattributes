@@ -1,0 +1,2 @@
+# Keep the original bytes for CSVs, data and SHA-256 manifests across checkouts.
+* -text

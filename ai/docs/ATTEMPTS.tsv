@@ -1,0 +1,17 @@
+date_msk	task	attempt	platform_score	local_score	original_file
+2026-11-29 12:14	2А	1	68.8767	68.8156	blend.csv
+2026-11-29 12:16	2Б	1	9.2259	12.2446	ranked.csv
+2026-11-29 12:17	2А	2	76.0683	76.7730	enhanced.csv
+2026-11-29 12:23	2Б	2	6.9575	14.5469	evidence.csv
+2026-11-29 12:31	2А	3	80.4937	80.2366	contextual-tree.csv
+2026-11-29 12:50	2Б	3	11.0505	19.5310	colab/hybrid.csv
+2026-11-29 12:55	2А	4	89.8457	90.7569	bertmix-tree.csv
+2026-11-29 13:24	2Б	4	14.2689	21.2978	arithmetic.csv
+2026-11-29 13:25	2А	5	90.3244	91.6315	bertmix-meta-frozen.csv
+2026-11-29 13:44	2Б	5	19.9011	27.0129 на 100 вопросах	qwen-arithmetic.csv
+2026-11-29 17:12	2А	6	90.4011	92.3960	align-cf.csv
+2026-11-29 18:27	2А	7	93.4246	93.7180	compact-modern-dual.csv
+2026-11-29 23:03	2А	8	94.0160	94.4958	compact-run/tta-five-final.csv
+2026-11-29 23:42	2А	9	94.4914	94.3004	strict-three/kaggle/paired-stack.csv
+2026-11-29 23:55	2А	10	94.6300	94.4798	strict-three/kaggle/context-odds.csv
+2026-12-01 22:47 (примерно)	2Б		51.3446		

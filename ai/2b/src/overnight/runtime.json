@@ -1,0 +1,32 @@
+{
+  "python": "3.12.14",
+  "environment": "Linux-7.3.4-1-cachyos-x86_64-with-glibc2.44",
+  "libraries": {
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1",
+    "pyarrow": "26.0.1",
+    "torch": "2.15.0",
+    "scikit-learn": "1.9.1",
+    "transformers": "5.23.0",
+    "peft": "0.21.3",
+    "bitsandbytes": "0.50.2",
+    "safetensors": "0.8.0",
+    "onnxruntime": "1.32.0",
+    "catboost": "1.2.10"
+  },
+  "seed": 42,
+  "inputs": {
+    "../e5-fp16/model.safetensors": "8cba5b9db04123ffe08bac3a77fdc684ef0ae0f31d3b78d8c53ed8494b4b9aef",
+    "gguf/weights.json": "babc68d5f9f1eac3e82b598b3e2592a839d1f20f18f835be53cf2809fc59499d",
+    "qwen-nf4/model.safetensors": "0466f044bdb9c154f53f3a75d057222aeaecf01f97f65b27965a24158fb54d85",
+    "data/train.csv": "35752fce1a4e0a98a2630054ae462acf57c78546c11a71a329fdbd1366d91674",
+    "data/test.csv": "1b263a3f44380a774efdbb82d77b4de8161036d15994706aa45d2fc81bb31f6c",
+    "data/sample_submission.csv": "d3430151c8fee96919f54fe0a06ce9d09d09378413b1d98aec8c5e2a3fb74f2f",
+    "data/train_groups.csv": "367fe02a38b5039fb066e4aa817d085d4f974a83310376fcc066e04d3fb3d5fa",
+    "data/corpus.parquet": "82946321f4701db349bd4b05e560168a821429b9d6ba3cc4043e73b3e8de20ff",
+    "data/score.py": "2cc2ebda7f791e16930094ab664f9bab91dbd72a2c33bae0b3caa8cab16a0eae",
+    "data/submission.py": "03ac67ee1f5a85a884772f20e0f2d8d4e25e2cb113949d5c78d240be0b65f1d7"
+  },
+  "llama_server": "631109b34"
+}

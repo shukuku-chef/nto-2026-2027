@@ -1,0 +1,226 @@
+{
+  "2a": {
+    "csv": "compact-modern-dual.csv",
+    "weights": [
+      "weights",
+      "modern-weights"
+    ],
+    "weight_sources": {
+      "weights": "compact-combined/weights"
+    },
+    "code": [
+      "augment.py",
+      "backbone_frozen.py",
+      "blend_bert.py",
+      "compact.py",
+      "decode.py",
+      "detailed.py",
+      "edits.py",
+      "finetune.py",
+      "fuse.py",
+      "infer_nli.py",
+      "meta.py",
+      "modern_verify.py",
+      "probe_stack.py",
+      "prune.py",
+      "relation.py",
+      "semantic.py",
+      "sibling.py",
+      "transfer_edits.py"
+    ],
+    "steps": [
+      {
+        "engine": "kaggle",
+        "args": [
+          "finetune.py"
+        ],
+        "env": {
+          "NTO_AUGMENT": "1",
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        }
+      },
+      {
+        "engine": "colab",
+        "args": [
+          "modern_verify.py"
+        ]
+      },
+      {
+        "engine": "kaggle",
+        "args": [
+          "infer_nli.py",
+          "--batch",
+          "8",
+          "--threads",
+          "1"
+        ],
+        "env": {
+          "OMP_NUM_THREADS": "1",
+          "OPENBLAS_NUM_THREADS": "1"
+        }
+      },
+      {
+        "engine": "cpu",
+        "args": [
+          "detailed.py"
+        ]
+      },
+      {
+        "engine": "cpu",
+        "args": [
+          "semantic.py"
+        ]
+      },
+      {
+        "engine": "cpu",
+        "args": [
+          "blend_bert.py",
+          "--encoder",
+          "bert-cf",
+          "--output",
+          "compact-cf"
+        ]
+      },
+      {
+        "engine": "cpu",
+        "args": [
+          "decode.py",
+          "--model",
+          "compact-cf"
+        ]
+      },
+      {
+        "engine": "cpu",
+        "args": [
+          "meta.py",
+          "--encoder",
+          "bert-cf",
+          "--tree",
+          "compact-cf",
+          "--frozen"
+        ]
+      },
+      {
+        "engine": "cpu",
+        "args": [
+          "blend_bert.py",
+          "--encoder",
+          "modern",
+          "--output",
+          "modern-mix"
+        ]
+      },
+      {
+        "engine": "cpu",
+        "args": [
+          "decode.py",
+          "--model",
+          "modern-mix"
+        ]
+      },
+      {
+        "engine": "cpu",
+        "args": [
+          "backbone_frozen.py",
+          "modern"
+        ]
+      },
+      {
+        "engine": "cpu",
+        "args": [
+          "probe_stack.py",
+          "compact-cf-meta-frozen",
+          "--features",
+          "modern-nli.npy",
+          "--output",
+          "compact-cf-modern"
+        ]
+      },
+      {
+        "engine": "cpu",
+        "args": [
+          "fuse.py",
+          "compact-cf-modern",
+          "modern-mix-meta-frozen",
+          "--output",
+          "compact-modern-dual"
+        ]
+      }
+    ]
+  },
+  "2b": {
+    "csv": "qwen-arithmetic.csv",
+    "weights": [
+      "e5-fp16",
+      "qwen-nf4"
+    ],
+    "code": [
+      "gpu_index.py",
+      "hybrid.py",
+      "arithmetic.py",
+      "qwen_reader.py",
+      "combine.py"
+    ],
+    "steps": [
+      {
+        "engine": "gpu",
+        "args": [
+          "gpu_index.py"
+        ]
+      },
+      {
+        "engine": "gpu",
+        "args": [
+          "hybrid.py"
+        ]
+      },
+      {
+        "engine": "cpu",
+        "args": [
+          "arithmetic.py",
+          "--retrieval-dir",
+          "."
+        ]
+      },
+      {
+        "engine": "gpu",
+        "args": [
+          "qwen_reader.py",
+          "--split",
+          "train",
+          "--limit",
+          "100",
+          "--batch",
+          "2"
+        ]
+      },
+      {
+        "engine": "gpu",
+        "args": [
+          "qwen_reader.py",
+          "--split",
+          "test",
+          "--batch",
+          "3"
+        ]
+      },
+      {
+        "engine": "cpu",
+        "args": [
+          "combine.py",
+          "--reader-train",
+          "hybrid-qwen-train.csv",
+          "--reader-test",
+          "hybrid-qwen-test.csv",
+          "--base-dir",
+          ".",
+          "--arithmetic-dir",
+          ".",
+          "--output",
+          "qwen-arithmetic.csv"
+        ]
+      }
+    ]
+  }
+}

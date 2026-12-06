@@ -1,0 +1,13 @@
+submitted_msk	task	file	incumbent	result	status	sha256
+2026-12-03 21:35	9	goal850/task_09_timing.csv	89.66	89.32	completed	
+2026-12-03 21:36	1	outbox/A_1_v3.csv	93.7	93.7	completed	
+2026-12-03 21:42	9	goal850/task_09_semantic.csv	89.66	90.01	completed	a74d79145640c78bafa462eae29ae606dc323ad9fb105bc7fcd6a54539b3dded
+2026-12-03 21:48	5	goal850/task_05_semisupervised.csv	72.71	72.77	completed	3ea9ca74ea9cd62dd9434afae45351aeaaad933ef02e624d2514663e9cde038d
+2026-12-03 21:50	2	outbox/B_2_v2.csv	65.95	65.78	completed	
+2026-12-03 21:55	2	goal850/task_02_hazards.csv	65.95	65.89	completed	5b9db90514a2883d80168c93cd780657b1893f157a99c07a2dc5cbe3aed271b9
+2026-12-03 21:59	3	goal850/task_03_equal_shells.csv	98.5	98.64	completed	a70c046f0a642b51f9608faaa78437ec8b8143aa98736ffbdd20b26a7558e21c
+2026-12-03 22:00	4	goal850/task_04_rounding.csv	85.95	85.9	completed	eab6674a196822221ce83e9579e98e5c531fb1fd384370cd546d0f2e4d16bffe
+2026-12-03 22:31	9	goal850/task_09_incumbent_plus_0_15.csv	90.01	90.2	completed	1ce43a316552ffba0e8b9ba159d6cc4800f340674dfc6b89edf93f7ab7f4e1e4
+2026-12-03 22:37	9	goal850/task_09_centre.csv	90.2	90.3	completed	9cef6955cff647ed2367ac4549c39afe44f0796c40b03adc85060f27958dd513
+2026-12-03 22:39	6	goal850/task_06_balanced.csv	99.62	99.68	completed	1599d234dbc7d8e87d5d3f6946b83d3ab1d51c28cc186e45c857296e996d7e36
+2026-12-04 21:27	9	goal850/task_09_full_answers_blend.csv	90.3	91.8	completed	51d9e1bcfb1f5d12b33114d41749a777268db1bf742bda202ced5159c54b6d91

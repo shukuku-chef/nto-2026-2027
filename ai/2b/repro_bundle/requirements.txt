@@ -1,0 +1,15 @@
+# Core ML & Data
+numpy>=1.26.0
+pandas>=2.1.0
+pyarrow>=15.0.0
+scipy>=1.11.0
+scikit-learn>=1.4.0
+lightgbm>=4.3.0
+pymorphy3>=2.0.0
+tqdm>=4.66.0
+
+# Neural Retrieval, Reranking & Fast AWQ LLM Inference (1x T4 16 GB)
+torch>=2.3.0
+transformers>=4.45.0
+accelerate>=0.34.0
+vllm>=0.6.3

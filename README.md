@@ -18,12 +18,10 @@ nto-2026-2027/
 │   ├── SUBMISSION_INDEX.tsv    # Опись выбранных сабмитов и SHA-256
 │   └── validate.py             # Валидатор сабмитов
 └── data-analysis/              # Профиль «Анализ данных»
-    ├── 01-solar-panels/        # Каждая задача самодостаточна: README, statement, data, src, submissions
+    ├── 01-solar-panels/        # Каждая задача самодостаточна: README, statement, data, src/solution.py, submissions
     ├── ...
     ├── 10-review-topics/
-    ├── goal850/                # Декабрьский раунд улучшений (814,64 → 817,04): код и ноутбуки
-    ├── shared/                 # Общие утилиты и скрипты междадачных раундов
-    ├── docs/                   # Сводки, протоколы раундов и журнал попыток
+    ├── DEFENSE_GUIDE.md        # Краткая шпаргалка для защиты всех 10 задач
     ├── SUBMISSION_INDEX.tsv    # Опись выбранных сабмитов и SHA-256
     └── validate.py             # Валидатор сабмитов
 ```
